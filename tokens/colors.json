@@ -1,0 +1,57 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "description": "RODVERSE — Color Tokens",
+  "colors": {
+    "primary": {
+      "name": "Verde Lima",
+      "value": "#ccf656",
+      "hex": "#ccf656",
+      "rgb": "rgb(204, 246, 86)",
+      "hsl": "hsl(80, 91%, 65%)",
+      "usage": "Cor primária. Destaques, CTAs, elementos de ênfase. Usar com parcimônia."
+    },
+    "background": {
+      "name": "Preto",
+      "value": "#0a0a0a",
+      "hex": "#0a0a0a",
+      "rgb": "rgb(10, 10, 10)",
+      "hsl": "hsl(0, 0%, 4%)",
+      "usage": "Fundo principal. Background padrão de todos os materiais RODVERSE."
+    },
+    "text": {
+      "name": "Branco",
+      "value": "#ffffff",
+      "hex": "#ffffff",
+      "rgb": "rgb(255, 255, 255)",
+      "hsl": "hsl(0, 0%, 100%)",
+      "usage": "Texto padrão sobre fundos escuros. Espaço negativo."
+    },
+    "neutral": {
+      "gray-subtle": {
+        "name": "Cinza Sutil",
+        "value": "#1a1a1a",
+        "hex": "#1a1a1a",
+        "usage": "Fundo de cards, separadores sutis sobre fundo preto."
+      },
+      "gray-medium": {
+        "name": "Cinza Médio",
+        "value": "#666666",
+        "hex": "#666666",
+        "usage": "Texto secundário, rodapés, metadados."
+      },
+      "gray-light": {
+        "name": "Cinza Claro",
+        "value": "#aaaaaa",
+        "hex": "#aaaaaa",
+        "usage": "Texto de apoio, placeholders, legendas."
+      }
+    }
+  },
+  "rules": [
+    "Fundo padrão é SEMPRE preto (#0a0a0a)",
+    "Verde lima NÃO deve ser usado como fundo de texto corrido",
+    "Nunca usar fundo branco como padrão em apresentações",
+    "Máximo 3 cores por composição/slide",
+    "Nunca usar gradientes coloridos (ex: roxo → rosa)"
+  ]
+}
